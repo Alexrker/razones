@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Mi Novia ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden; /* Scroll horizontal bloqueado */
+      /* overflow-y: hidden; eliminado para permitir scroll vertical */
+      position: relative;
+    }
+
+    header {
+      padding: 60px 20px;
+      font-family: 'Pacifico', cursive;
+      z-index: 1;
+      position: relative;
+    }
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    section {
+      max-width: 800px;
+      margin: auto;
+      padding: 30px 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 15px;
+      font-family: 'Pacifico', cursive;
+    }
+
+    section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    section li {
+      font-size: 1.2em;
+      line-height: 1.8em;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      padding: 50px 20px;
+      font-size: 2em;
+      font-family: 'Pacifico', cursive;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      margin: 30px auto;
+      max-width: 800px;
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Corazones grandes flotando */
+    .heart {
+      position: fixed;
+      color: rgba(255, 0, 100, 0.7);
+      font-size: 50px;
+      animation: float 8s linear infinite;
+      z-index: 0;
+      user-select: none;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Corazones grandes flotando -->
+  <div class="heart" style="left:5%; animation-delay:0s;">♥</div>
+  <div class="heart" style="left:15%; animation-delay:1s; font-size:60px;">♥</div>
+  <div class="heart" style="left:25%; animation-delay:2s; font-size:55px;">♥</div>
+  <div class="heart" style="left:35%; animation-delay:3s; font-size:50px;">♥</div>
+  <div class="heart" style="left:45%; animation-delay:4s; font-size:65px;">♥</div>
+  <div class="heart" style="left:55%; animation-delay:2.5s; font-size:50px;">♥</div>
+  <div class="heart" style="left:65%; animation-delay:1.5s; font-size:60px;">♥</div>
+  <div class="heart" style="left:75%; animation-delay:3.5s; font-size:55px;">♥</div>
+  <div class="heart" style="left:85%; animation-delay:0.5s; font-size:50px;">♥</div>
+  <div class="heart" style="left:95%; animation-delay:4.5s; font-size:65px;">♥</div>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>RAZONES POR LAS QUE TE AMO Y TE AMARÉ 💕</h1>
+  </header>
+
+  <!-- Sección con cosas que amas de ella -->
+  <section>
+    <h2>Lo que amo de vos 💖</h2>
+    <ul>
+      <li>Tu sonrisa que ilumina mi día. ♥</li>
+      <li>Tus ojos que me hipnotizan. ♡</li>
+      <li>Tu risa contagiosa. ♥</li>
+      <li>Cómo me haces sentir seguro. ♡</li>
+      <li>Tu manera de escucharme. ♥</li>
+      <li>Tu paciencia conmigo. ♡</li>
+      <li>La dulzura de tu voz. ♥</li>
+      <li>Cómo te preocupas por los demás. ♡</li>
+      <li>Tu sentido del humor. ♥</li>
+      <li>Tu inteligencia y forma de pensar. ♡</li>
+
+      <li>Cómo me enseñas cosas nuevas. ♥</li>
+      <li>Tu pasión por lo que amas. ♡</li>
+      <li>Tu autenticidad. ♥</li>
+      <li>Tu bondad. ♡</li>
+      <li>Cómo siempre buscas ayudar. ♥</li>
+      <li>Tu forma de animarme. ♡</li>
+      <li>Tu forma de dar consejos. ♥</li>
+      <li>Cómo te ríes de las tonterías que digo. ♡</li>
+      <li>Tus gestos tiernos. ♥</li>
+      <li>Tu forma de vestir. ♡</li>
+
+      <li>Tu belleza natural. ♥</li>
+      <li>Tu entusiasmo por la vida. ♡</li>
+      <li>Cómo te emocionas por cosas pequeñas. ♥</li>
+      <li>La forma en que celebras mis logros. ♡</li>
+      <li>Tu empatía. ♥</li>
+      <li>Cómo me haces sentir valioso. ♡</li>
+      <li>Cómo siempre me apoyas. ♥</li>
+      <li>Cómo respetas mis decisiones. ♡</li>
+      <li>Tu honestidad. ♥</li>
+      <li>La manera en que me haces reír. ♡</li>
+
+      <li>Tu lealtad. ♥</li>
+      <li>Cómo compartimos secretos. ♡</li>
+      <li>La complicidad que tenemos. ♥</li>
+      <li>Tus mensajes cariñosos. ♡</li>
+      <li>Tu manera de cuidarme. ♥</li>
+      <li>Cómo me haces sentir especial. ♡</li>
+      <li>Tu creatividad. ♥</li>
+      <li>Cómo enfrentamos problemas juntos. ♡</li>
+      <li>Tu optimismo. ♥</li>
+      <li>Tu determinación. ♡</li>
+
+      <li>La forma en que luchas por tus sueños. ♥</li>
+      <li>Tu humildad. ♡</li>
+      <li>Cómo aprecias los pequeños momentos. ♥</li>
+      <li>Tu alegría genuina. ♡</li>
+      <li>Cómo me haces sentir feliz. ♥</li>
+      <li>Tu ternura en los gestos más simples. ♡</li>
+      <li>Tu sinceridad. ♥</li>
+      <li>Cómo me enseñas a ser mejor. ♡</li>
+      <li>La manera en que me inspiras confianza. ♥</li>
+      <li>Tu pasión por aprender. ♡</li>
+
+      <li>Tu perseverancia. ♥</li>
+      <li>Cómo me motivas a mejorar. ♡</li>
+      <li>Cómo disfrutas de la vida conmigo. ♥</li>
+      <li>La forma en que te iluminas cuando estás feliz. ♡</li>
+      <li>Cómo confías en mí. ♥</li>
+      <li>Tu romanticismo. ♡</li>
+      <li>La forma en que me haces sentir amado. ♥</li>
+      <li>Tu energía positiva. ♡</li>
+      <li>Tu apoyo incondicional. ♥</li>
+      <li>Cómo me haces sentir cómodo siendo yo mismo. ♡</li>
+
+      <li>Tu fuerza interior. ♥</li>
+      <li>La forma en que me respetas siempre. ♡</li>
+      <li>Tu entusiasmo por nuestros planes juntos. ♥</li>
+      <li>Cómo me haces sentir importante. ♡</li>
+      <li>Tu honestidad incluso en cosas difíciles. ♥</li>
+      <li>Tu forma de demostrar cariño. ♡</li>
+      <li>Cómo me haces creer en el amor. ♥</li>
+      <li>Tu presencia que me tranquiliza. ♡</li>
+      <li>Que simplemente sos vos, y eso me hace amarte cada día más. ♥</li>
+    </ul>
+  </section>
+
+  <!-- Mensaje final -->
+  <footer>
+    FELICES DOS MESES AMOR 💖
+  </footer>
+
+</body>
+</html>
